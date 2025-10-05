@@ -3,46 +3,71 @@ import html from "../../public/html.png";
 import css from "../../public/css.jpg";
 import java from "../../public/java.png";
 import javascript from "../../public/javascript.png";
-import oracle from "../../public/oracle.png";
+
 import spring from "../../public/spring.png";
 import springBoot from "../../public/springBoot.jpg";
+import hibernate from "../../public/jsp.png";
+import jdbc from "../../public/jdbc.jpg"
+import jpa from "../../public/jpa.jpg"
+import jsp from "../../public/jsp.png"
 function Experiance() {
   const cardItem = [
-    {
-      id: 1,
+     {
+      id: 6,
       logo: html,
-      name: "MongoDB",
+      name: "HTML",
     },
     {
-      id: 2,
+      id: 1,
       logo: css,
       name: "CSS",
     },
+
+      {
+      id: 2,
+      logo: javascript,
+      name: "JavaScript",
+    },
+
     {
       id: 3,
       logo: java,
       name: "Java",
     },
+
+    
+     {
+      id: 6,
+      logo: hibernate,
+      name: "Hibernate",
+    },
+
+      {
+      id: 7,
+      logo: jdbc,
+      name: "JDBC",
+    },
+      {
+      id: 7,
+      logo: jpa,
+      name: "JPA",
+    },
+      {
+      id: 8,
+      logo: jsp,
+      name: "JSP",
+    },
     {
       id: 4,
-      logo: javascript,
-      name: "JavaScript",
-    },
-    {
-      id: 5,
-      logo: oracle,
-      name: "Oracle",
-    },
-    {
-      id: 6,
       logo: spring,
       name: "Spring",
     },
     {
-      id: 7,
+      id: 5,
       logo: springBoot,
       name: "Spring Boot",
     },
+     
   ];
   return (
     <div
@@ -52,7 +77,7 @@ function Experiance() {
       <div>
         <h1 className="text-3xl font-bold mb-5">Experiance</h1>
         <p className="  ">
-          I've more than 2 years of experiance in below technologies.
+          I' am doing Training as a Java Full Stack Developer . Here are the at the J/Q-Spider,Noida.
         </p>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-7 my-3">
           {cardItem.map(({ id, logo, name }) => (

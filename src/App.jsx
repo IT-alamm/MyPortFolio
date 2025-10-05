@@ -7,6 +7,7 @@ import Experiance from "./components/Experiance";
 import Footer from "./components/Footer";
 import Contact from "./components/Contact";
 import { Toaster } from "react-hot-toast";
+import Resume from "./Resume";
 
 function App() {
   return (
@@ -17,7 +18,9 @@ function App() {
         <About />
         <PortFolio />
         <Experiance />
+        
         <Contact />
+        <Resume />
         <Footer />
       </div>
       <Toaster />
